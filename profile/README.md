@@ -4,5 +4,6 @@ ErgoScan is an explorer for the Ergo blockchain. It runs its own node and index 
 
 - **Website:** [ergoscan.me](https://ergoscan.me)
 - **API:** [api.ergoscan.me](https://api.ergoscan.me/docs). Explorer API paths, no key needed.
+- **For developers:** [ergoscan-js](https://github.com/ergoscan/ergoscan-js), a TypeScript client for the API; [skills](https://github.com/ergoscan/skills) for AI agents.
 - **Problems and ideas:** [issues](https://github.com/ergoscan/ergoscan/issues)
 - **X:** [@ergoscan_me](https://x.com/ergoscan_me)
